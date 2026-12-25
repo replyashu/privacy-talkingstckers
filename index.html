@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>TalkSticker Privacy Policy</h1>
-<p class="muted">Effective date: 23 November 2026 (version 1.2.4)</p>
+<p class="muted">Effective date: 26 December 2026 (version 1.4.0)</p>
 
 <p>TalkSticker ("the app") turns short voice clips into videos and stickers of cartoon characters talking. This policy explains what happens to your information.</p>
 
@@ -21,10 +21,11 @@
 <ul>
   <li>No account or sign-up.</li>
   <li>Your voice recordings and photos are processed on your phone and are never uploaded to us.</li>
-  <li>We do not sell your data. The only ads are optional: if you choose to watch one to remove the watermark from a clip, Google AdMob shows it.</li>
+  <li>We do not sell your data. The only ads are optional: if you choose to watch one (for example to remove the watermark from a clip), Google AdMob shows it.</li>
   <li>If you allow it (on by default, and you can switch it off in Settings), the app sends anonymous usage statistics and crash reports so we can fix problems.</li>
   <li>Purchases are handled entirely by Google Play. We never see your card or UPI details.</li>
   <li>Invites use a random app ID (not your name, number or email) so we can tell when a friend joined from your link.</li>
+  <li>AI wishes (optional, adults only): only the occasion, the style and the language you pick are sent to Google's Gemini to write the lines. The friend's name you type stays on your phone.</li>
 </ul>
 
 <h2>Microphone and voice</h2>
@@ -33,11 +34,22 @@
 <h2>Photos and photo characters</h2>
 <p>If you make a character from a selfie or a pet photo, the photo is processed only on your device. Face and mouth positions are found with Google ML Kit's on-device face detection. The cropped photo and mouth position are stored in the app's private storage on your phone. They are never uploaded, and you can delete a photo character at any time. Before you pick a photo, the app asks you to confirm that it shows you or your pet, or that you have permission to use it.</p>
 
+<h2>Photo stickers</h2>
+<p>If you make stickers from a photo, the photo is processed only on your device, in the same way as a photo character (Google ML Kit's on-device face detection finds the face). The stickers are stored in the app's private storage on your phone and are never uploaded to us. You can remove them at any time under My stickers. The app asks you to confirm that the photo shows you or your pet, or that you have permission to use it.</p>
+
+<h2>Wishes with a name and AI wishes</h2>
+<p>On the Wishes screen you can type a friend's name and pick an occasion. The name is used only on your phone: it is put into the line the character says and shown on the clip, and the app remembers the last few names so you can pick them again. The name is never sent to us or to Google.</p>
+<p>If you tap "Write 3 new wishes", the app asks Google's Gemini model (through Firebase AI Logic) to write three short lines. The request contains only the occasion, the style and the language you chose, and the wishes already on your screen so they are not repeated. It never contains the name or anything else you typed. As with any request to Firebase, it also carries technical details (the app version, the app's Firebase ID and, if the invite feature has created one, your random anonymous ID), and Google sees the IP address it comes from. Google processes the request under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and may use it to improve its services.</p>
+<p>AI wishes are for adults: the app asks once whether you are 18 or older. They are not offered in the European Economic Area, the United Kingdom, Switzerland and a few countries where Google does not provide the service; the ready-made wishes work everywhere. If an AI-written line is not OK, tap the flag next to it: the line is removed from your phone and, if usage statistics are on, sent to us so we can review it.</p>
+
+<h2>Checking that the app is genuine</h2>
+<p>To stop other apps from misusing the AI service, the app uses Firebase App Check with Google Play Integrity. Google checks that the app is the genuine one installed from Google Play and that it runs on a genuine Android device. This uses app and device integrity information, not your name, contacts, photos or anything you type. It happens when you use AI wishes or invites, even if usage statistics are off, because it protects those features.</p>
+
 <h2>Videos you reply to</h2>
 <p>If you share a friend's video into TalkSticker to reply to it, the app copies it into its private storage on your phone so it can make your reply video. It is not uploaded to us.</p>
 
 <h2>Optional ads</h2>
-<p>If you tap "Watch ad" (to remove the watermark from a clip, or to try a locked character free for 24 hours), Google AdMob shows a short video ad. AdMob may collect your device's advertising ID, IP address and app interactions to show and measure ads, as described in <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>. In the EEA, UK and Switzerland you're asked for consent first, and you can change or withdraw it any time in the app under Settings → Ad privacy choices. Ads are never shown unless you ask for one, and Pro members never need them. Your recordings, photos and clips are never shared with AdMob.</p>
+<p>If you tap "Watch ad" (for example to remove the watermark from a clip, to unlock a character, voice or sticker pack for free, or to get more AI wishes or photo stickers on a day when the free ones are used up), Google AdMob shows a short video ad. AdMob may collect your device's advertising ID, IP address and app interactions to show and measure ads, as described in <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>. In the EEA, UK and Switzerland you're asked for consent first, and you can change or withdraw it any time in the app under Settings → Ad privacy choices. Ads are never shown unless you ask for one, and Pro members never need them. Your recordings, photos and clips are never shared with AdMob.</p>
 
 <h2>Sharing and sticker packs</h2>
 <p>When you tap Share, the app creates a video file on your phone and hands it to the app you choose, such as a messaging app. When you add your sticker pack to WhatsApp, WhatsApp reads your sticker images from the app. What happens after that is governed by that app's privacy policy.</p>
@@ -67,7 +79,7 @@
 <p>Links in shared videos point to the app's Google Play page and include which character was used and, if available, your invite ID. When the app is installed from such a link, Google Play's Install Referrer tells the app that link's details, so the app can open on the same character. If usage statistics are on, the source is also counted in aggregate.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children under 13. Please don't make photo characters of children.</p>
+<p>The app is not directed at children under 13. Please don't make photo characters or photo stickers of children. AI wishes are for adults (18 or older) only.</p>
 
 <h2>Changes</h2>
 <p>If we change what the app collects, we will update this policy and the app's Google Play data safety section before that version is released.</p>
